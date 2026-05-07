@@ -1,0 +1,7 @@
+2026-05-06 19:34:31 | INFO     | app.db.supabase_client:_create_supabase_client:29 — ✅ Supabase client connected successfully
+2026-05-06 19:34:33 | INFO     | app.services.retell_api_client:_create_retell_client:30 — ✅ Retell AI async client initialized
+2026-05-06 19:34:33 | INFO     | app:create_app:63 — 🚀 GJ 5 Fashion Voice AI v1.0.0 initialized
+2026-05-06 19:34:34 | INFO     | app.db.supabase_client:_create_supabase_client:29 — ✅ Supabase client connected successfully
+2026-05-06 19:34:35 | INFO     | app.services.retell_api_client:_create_retell_client:30 — ✅ Retell AI async client initialized
+2026-05-06 19:34:35 | INFO     | app:create_app:63 — 🚀 GJ 5 Fashion Voice AI v1.0.0 initialized
+2026-05-06 19:34:35 | INFO     | app:create_app:63 — 🚀 GJ 5 Fashion Voice AI v1.0.0 initialized
